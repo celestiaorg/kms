@@ -5,7 +5,8 @@
 > serving celestia-core's `SignRawBytes` privval request, which a
 > Celestia validator uses to sign its compact block when it proposes.
 > Without it, a Celestia validator behind kms can vote but cannot propose.
-> The change is proposed upstream; once cosmos/kms supports
+> The change is proposed upstream in
+> [cosmos/kms#105](https://github.com/cosmos/kms/pull/105); once cosmos/kms supports
 > `SignRawBytes`, this fork can be removed and operators can use
 > cosmos/kms directly. Keep the fork's diff from upstream to that one
 > feature.
